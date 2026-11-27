@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+type: software
+message: "If you use this software, derivative works, or outputs, please cite it as below."
+title: "<Project Title>"
+authors:
+  - family-names: "<Last Name>"
+    given-names: "<First Name>"
+    affiliation: "Institute of Plasma Physics, Chinese Academy of Sciences (ASIPP)"
+repository-code: "https://github.com/TokFusionAI/<repo-name>"
+license-url: "https://github.com/TokFusionAI/licenses/blob/v1.0/AcademicUseLicense-v1.0"
+# Uncomment and fill in preferred-citation if an associated paper exists:
+# preferred-citation:
+#   type: article
+#   title: "<Paper Title>"
+#   authors:
+#     - family-names: "<Last Name>"
+#       given-names: "<First Name>"
+#   journal: "<Journal or Conference Name>"
+#   year: 2026
+#   doi: "<10.xxxx/xxxxx>"
